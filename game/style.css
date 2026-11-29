@@ -1,0 +1,30 @@
+/* Lantern Clash — page chrome only; all game art is drawn on the canvas. */
+html, body { margin: 0; padding: 0; background: #0b0e1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #e8e4d8;
+}
+#stage-wrap { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #10142a;
+  box-shadow: 0 0 60px rgba(255, 120, 40, 0.12), 0 0 60px rgba(60, 140, 255, 0.12);
+}
+#help {
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  padding: 10px 14px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b9b4a4;
+}
+#help .col { display: flex; flex-direction: column; }
+#help b { color: #ffd9a0; letter-spacing: 0.08em; }
+#help b:last-of-type { color: #a8d8ff; }
